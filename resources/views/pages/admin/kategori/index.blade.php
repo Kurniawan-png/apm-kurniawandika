@@ -28,7 +28,7 @@
                                             <td>Kekerasan</td>
                                             <td>Deskripsi tentang jenis pengaduan kekerasan</td>
                                             <td>
-                                                <a href="kategori-add.html" class="btn btn-warning btn-xs"
+                                                <a href="/kategori/1/edit" class="btn btn-warning btn-xs"
                                                     title="Edit Masyarakat">
                                                     <li class="fa fa-edit"></li>
                                                 </a>
@@ -39,7 +39,7 @@
                                             <td>Pencemaran</td>
                                             <td>Deskripsi tentang jenis pengaduan Pencemaran Lingkungan</td>
                                             <td>
-                                                <a href="kategori-add.html" class="btn btn-warning btn-xs"
+                                                <a href="/kategori/2/edit" class="btn btn-warning btn-xs"
                                                     title="Edit Masyarakat">
                                                     <li class="fa fa-edit"></li>
                                                 </a>
