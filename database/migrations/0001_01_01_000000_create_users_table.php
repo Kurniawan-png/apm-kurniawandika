@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('nik',50)->unique();
             $table->string('name');
-            $table->enum('jeniskelamin',['laki-laki','perempuam']);
+            $table->enum('jeniskelamin',['laki-laki','perempuan']);
             $table->text('alamat');
             $table->string('no_telp',20);
             $table->enum('role',['Masyarakat','Petugas','Admin'])->default('Masyarakat');
