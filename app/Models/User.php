@@ -42,4 +42,14 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
         ];
     }
+    // relasi ke tb pengaduan
+    public function pengaduan()
+    {
+        return $this->hasMany('pengaduan', 'masyarakat_id', 'id');
+    }
+    // relasi ke tb tanggapin
+    public function tanggapan()
+    {
+        return $this->hasMany('tanggapan', 'users_id', 'id');
+    }
 }
