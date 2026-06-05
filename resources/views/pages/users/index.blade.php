@@ -153,7 +153,7 @@
                   <input type="email" class="form form-control" id="textEmail">
                 </div>
                 <div class="form form-group">
-                  <label for="textPasswordLogin">Email</label>
+                  <label for="textPasswordLogin">Password</label>
                   <input type="password" class="form form-control" id="textPasswordLogin">
                 </div>
                 <a href="user-pengaduanku.html" class="btn btn-success btn-md mt-3 d-flex"><i class="icon bi bi-lock"></i> Login</a>
